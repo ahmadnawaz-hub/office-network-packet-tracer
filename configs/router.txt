@@ -1,17 +1,18 @@
 R1#show running-config
 Building configuration...
 
-Current configuration : 839 bytes
+Current configuration : 836 bytes
 !
 version 15.1
 no service timestamps log datetime msec
 no service timestamps debug datetime msec
-no service password-encryption
+service password-encryption
 !
 hostname R1
 !
 !
 !
+enable secret 5 $1$mERr$4dpRATIgxQacPVK0CfNV4/
 !
 !
 !
@@ -83,38 +84,7 @@ line aux 0
 !
 line vty 0 4
  login
-! 
+!
 !
 !
 end
-Verification
-
-ping 192.168.20.130
-C:\>ping 192.168.20.130
-
-Pinging 192.168.20.130 with 32 bytes of data:
-
-Reply from 192.168.20.130: bytes=32 time<1ms TTL=127
-Reply from 192.168.20.130: bytes=32 time<1ms TTL=127
-Reply from 192.168.20.130: bytes=32 time<1ms TTL=127
-Reply from 192.168.20.130: bytes=32 time<1ms TTL=127
-
-Ping statistics for 192.168.20.130:
-    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
-Approximate round trip times in milli-seconds:
-    Minimum = 0ms, Maximum = 0ms, Average = 0ms
-
-ping 192.168.20.2
-C:\>ping 192.168.20.2
-
-Pinging 192.168.20.2 with 32 bytes of data:
-
-Reply from 192.168.20.2: bytes=32 time<1ms TTL=127
-Reply from 192.168.20.2: bytes=32 time<1ms TTL=127
-Reply from 192.168.20.2: bytes=32 time<1ms TTL=127
-Reply from 192.168.20.2: bytes=32 time<1ms TTL=127
-
-Ping statistics for 192.168.20.2:
-    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
-Approximate round trip times in milli-seconds:
-    Minimum = 0ms, Maximum = 0ms, Average = 0ms
