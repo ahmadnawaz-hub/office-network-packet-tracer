@@ -12,7 +12,6 @@ hostname R1
 !
 !
 !
-enable secret 5 $1$mERr$4dpRATIgxQacPVK0CfNV4/
 !
 !
 !
@@ -89,11 +88,6 @@ line vty 0 4
 !
 end
 Verification
-Interface              IP-Address      OK? Method Status                Protocol 
-GigabitEthernet0/0     192.168.20.1    YES manual up                    up 
-GigabitEthernet0/1     192.168.20.129  YES manual up                    up 
-GigabitEthernet0/2     unassigned      YES unset  administratively down down 
-Vlan1                  unassigned      YES unset  administratively down down
 
 ping 192.168.20.130
 C:\>ping 192.168.20.130
@@ -124,4 +118,3 @@ Ping statistics for 192.168.20.2:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
     Minimum = 0ms, Maximum = 0ms, Average = 0ms
-
