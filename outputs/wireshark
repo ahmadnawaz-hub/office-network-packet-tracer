@@ -11,7 +11,7 @@ My PC (192.168.1.13) asked the DNS server (192.168.1.1) for the address of googl
 The server answered with  Standard query response 0x0002 A google.com A 142.250.200.174
 
 ICMP REQWEST
-My PC (192.168.1.13) sent an ICMP echo request (type 74) to 142.250.200.174 .
+My PC (192.168.1.13) sent an ICMP echo request (type 0) to 142.250.200.174 .
 The server sent back an echo reply (type 0), which shows it is reachable.
 
 ICMP REPLY
