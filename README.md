@@ -18,3 +18,5 @@ Network:   192.168.20.128/26
 Gateway:   192.168.20.129 (first usable, on the router)
 Usable:    192.168.20.129 - 192.168.20.190
 Broadcast: 192.168.20.191
+ARP before the first ping
+Before the first ping, PC1 checks the subnet mask and sees that PC2 is in a different subnet, so the packet has to go through the gateway. PC1 broadcasts an ARP request asking who has 192.168.20.1, and the router replies with its MAC address. PC1 then sends the echo request to that MAC, with PC2's IP as the destination. The router also uses ARP on the Support side to find PC2's MAC before delivering it, so the first ping can time out.
