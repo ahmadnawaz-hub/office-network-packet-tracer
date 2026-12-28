@@ -1,6 +1,6 @@
 ### DNS query and answer
 My PC ( 192.168.1.13) asked the DNS server ( 192.168.1.1  ) for the address of google.com.
-The server answered with   Standard query 0x0002 A google.com
+The server answered with   Standard query 0x0002 A google.com 142.250.200.174
 
 ### DNS query and answer
 My PC (192.168.1.1) asked the DNS server (192.168.1.13) for the address of google.com.
