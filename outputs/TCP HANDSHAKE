@@ -1,0 +1,1328 @@
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     41 6.219318600                   192.168.1.13          35.190.80.1           TCP      66     64761 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 41: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64761, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     42 6.475205100    0.255886500    192.168.1.13          35.190.80.1           TCP      66     64762 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 42: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64762, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     45 7.223320300    0.748115200    192.168.1.13          35.190.80.1           TCP      66     [TCP Retransmission] 64761 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 45: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64761, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     49 7.481677100    0.258356800    192.168.1.13          35.190.80.1           TCP      66     [TCP Retransmission] 64762 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 49: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64762, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     50 9.231015600    1.749338500    192.168.1.13          35.190.80.1           TCP      66     [TCP Retransmission] 64761 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 50: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64761, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     51 9.487286500    0.256270900    192.168.1.13          35.190.80.1           TCP      66     [TCP Retransmission] 64762 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 51: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64762, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     68 13.242484300   3.755197800    192.168.1.13          35.190.80.1           TCP      66     [TCP Retransmission] 64761 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 68: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64761, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     69 13.495397600   0.252913300    192.168.1.13          35.190.80.1           TCP      66     [TCP Retransmission] 64762 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 69: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64762, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     91 18.122626400   4.627228800    192.168.1.13          52.123.129.14         TCP      66     64763 → 443 [SYN] Seq=0 Win=65535 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 91: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.123.129.14
+Transmission Control Protocol, Src Port: 64763, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+     92 18.174941000   0.052314600    52.123.129.14         192.168.1.13          TCP      66     443 → 64763 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 WS=256 SACK_PERM
+
+Frame 92: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.123.129.14, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64763, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    370 20.568819100   2.393878100    192.168.1.13          104.18.41.41          TCP      66     64764 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 370: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 104.18.41.41
+Transmission Control Protocol, Src Port: 64764, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    373 20.598041700   0.029222600    104.18.41.41          192.168.1.13          TCP      66     443 → 64764 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=8192
+
+Frame 373: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.18.41.41, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64764, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    423 21.060005400   0.461963700    192.168.1.13          108.139.60.28         TCP      66     64765 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 423: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 108.139.60.28
+Transmission Control Protocol, Src Port: 64765, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    425 21.109543600   0.049538200    108.139.60.28         192.168.1.13          TCP      66     443 → 64765 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 425: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 108.139.60.28, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64765, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    453 21.255296700   0.145753100    192.168.1.13          35.190.80.1           TCP      66     [TCP Retransmission] 64761 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 453: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64761, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    458 21.502112800   0.246816100    192.168.1.13          35.190.80.1           TCP      66     [TCP Retransmission] 64762 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 458: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 35.190.80.1
+Transmission Control Protocol, Src Port: 64762, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    463 22.014817800   0.512705000    192.168.1.13          104.18.43.111         TCP      66     64766 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 463: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 104.18.43.111
+Transmission Control Protocol, Src Port: 64766, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    464 22.045558700   0.030740900    104.18.43.111         192.168.1.13          TCP      66     443 → 64766 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=8192
+
+Frame 464: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.18.43.111, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64766, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    490 22.677288800   0.631730100    192.168.1.13          151.101.193.91        TCP      66     64767 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 490: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 151.101.193.91
+Transmission Control Protocol, Src Port: 64767, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    498 22.742216400   0.064927600    192.168.1.13          151.101.65.91         TCP      66     64768 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 498: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 151.101.65.91
+Transmission Control Protocol, Src Port: 64768, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    504 22.858393400   0.116177000    151.101.193.91        192.168.1.13          TCP      70     443 → 64767 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=512
+
+Frame 504: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 151.101.193.91, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64767, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    522 22.894076900   0.035683500    151.101.65.91         192.168.1.13          TCP      66     443 → 64768 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=512
+
+Frame 522: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 151.101.65.91, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64768, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    602 23.681286300   0.787209400    192.168.1.13          142.250.203.174       TCP      66     64769 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 602: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 142.250.203.174
+Transmission Control Protocol, Src Port: 64769, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    608 23.729600900   0.048314600    142.250.203.174       192.168.1.13          TCP      66     443 → 64769 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1412 SACK_PERM WS=256
+
+Frame 608: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 142.250.203.174, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64769, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    629 23.787356800   0.057755900    192.168.1.13          104.18.43.111         TCP      66     64770 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 629: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 104.18.43.111
+Transmission Control Protocol, Src Port: 64770, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    630 23.818265000   0.030908200    104.18.43.111         192.168.1.13          TCP      66     443 → 64770 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=8192
+
+Frame 630: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.18.43.111, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64770, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    691 23.949288200   0.131023200    151.101.65.91         192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64768 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=512
+
+Frame 691: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 151.101.65.91, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64768, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    720 24.011752600   0.062464400    192.168.1.13          142.251.209.42        TCP      66     64771 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 720: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 142.251.209.42
+Transmission Control Protocol, Src Port: 64771, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    820 24.166141600   0.154389000    142.251.209.42        192.168.1.13          TCP      66     443 → 64771 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1412 SACK_PERM WS=256
+
+Frame 820: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 142.251.209.42, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64771, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    828 24.173196100   0.007054500    192.168.1.13          104.18.4.137          TCP      66     64772 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 828: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 104.18.4.137
+Transmission Control Protocol, Src Port: 64772, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    864 24.234867100   0.061671000    192.168.1.13          104.18.5.137          TCP      66     64773 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 864: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 104.18.5.137
+Transmission Control Protocol, Src Port: 64773, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+    881 24.268606600   0.033739500    104.18.5.137          192.168.1.13          TCP      66     443 → 64773 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=8192
+
+Frame 881: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.18.5.137, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64773, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1043 25.026262400   0.757655800    192.168.1.13          104.18.4.137          TCP      66     64774 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 1043: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 104.18.4.137
+Transmission Control Protocol, Src Port: 64774, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1046 25.033886400   0.007624000    192.168.1.13          3.19.8.217            TCP      66     64775 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 1046: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 3.19.8.217
+Transmission Control Protocol, Src Port: 64775, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1115 25.085412400   0.051526000    104.18.4.137          192.168.1.13          TCP      66     443 → 64774 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=8192
+
+Frame 1115: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.18.4.137, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64774, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1290 25.239924400   0.154512000    104.18.4.137          192.168.1.13          TCP      66     443 → 64772 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=8192
+
+Frame 1290: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.18.4.137, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64772, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1327 25.284696200   0.044771800    192.168.1.13          3.19.8.217            TCP      66     64776 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 1327: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 3.19.8.217
+Transmission Control Protocol, Src Port: 64776, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1380 25.349444700   0.064748500    3.19.8.217            192.168.1.13          TCP      66     443 → 64775 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 1380: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 3.19.8.217, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64775, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1461 25.580129600   0.230684900    3.19.8.217            192.168.1.13          TCP      66     443 → 64776 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 1461: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 3.19.8.217, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64776, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1484 25.661011300   0.080881700    192.168.1.13          142.251.154.11        TCP      66     64777 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 1484: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 142.251.154.11
+Transmission Control Protocol, Src Port: 64777, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1488 25.708626200   0.047614900    142.251.154.11        192.168.1.13          TCP      70     443 → 64777 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1412 SACK_PERM WS=256
+
+Frame 1488: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 142.251.154.11, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64777, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1508 25.745180100   0.036553900    192.168.1.13          108.139.64.145        TCP      66     64778 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 1508: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 108.139.64.145
+Transmission Control Protocol, Src Port: 64778, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1524 25.794812400   0.049632300    108.139.64.145        192.168.1.13          TCP      66     443 → 64778 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 1524: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 108.139.64.145, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64778, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1735 26.183150900   0.388338500    192.168.1.13          108.139.64.145        TCP      66     64779 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 1735: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 108.139.64.145
+Transmission Control Protocol, Src Port: 64779, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1843 26.233493200   0.050342300    108.139.64.145        192.168.1.13          TCP      66     443 → 64779 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 1843: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 108.139.64.145, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64779, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1960 26.776653500   0.543160300    192.168.1.13          142.250.202.14        TCP      66     64780 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 1960: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 142.250.202.14
+Transmission Control Protocol, Src Port: 64780, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   1962 26.825672800   0.049019300    142.250.202.14        192.168.1.13          TCP      70     443 → 64780 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1412 SACK_PERM WS=256
+
+Frame 1962: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 142.250.202.14, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64780, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2044 27.867631100   1.041958300    192.168.1.13          52.32.165.214         TCP      66     64781 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2044: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.32.165.214
+Transmission Control Protocol, Src Port: 64781, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2093 27.916605200   0.048974100    192.168.1.13          143.204.55.44         TCP      66     64782 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2093: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 143.204.55.44
+Transmission Control Protocol, Src Port: 64782, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2115 27.926781800   0.010176600    192.168.1.13          54.158.164.13         TCP      66     64783 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2115: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 54.158.164.13
+Transmission Control Protocol, Src Port: 64783, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2116 27.934218500   0.007436700    192.168.1.13          52.13.54.113          TCP      66     64784 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2116: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.13.54.113
+Transmission Control Protocol, Src Port: 64784, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2146 27.956222000   0.022003500    192.168.1.13          18.161.69.51          TCP      66     64785 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2146: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 18.161.69.51
+Transmission Control Protocol, Src Port: 64785, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2152 27.984707400   0.028485400    192.168.1.13          143.204.55.3          TCP      66     64786 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2152: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 143.204.55.3
+Transmission Control Protocol, Src Port: 64786, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2159 28.016976300   0.032268900    18.161.69.51          192.168.1.13          TCP      66     443 → 64785 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2159: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 18.161.69.51, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64785, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2162 28.019281400   0.002305100    192.168.1.13          3.165.190.102         TCP      66     64787 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2162: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 3.165.190.102
+Transmission Control Protocol, Src Port: 64787, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2164 28.066437000   0.047155600    143.204.55.44         192.168.1.13          TCP      70     443 → 64782 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2164: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 143.204.55.44, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64782, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2174 28.085738600   0.019301600    192.168.1.13          3.165.190.107         TCP      66     64788 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2174: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 3.165.190.107
+Transmission Control Protocol, Src Port: 64788, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2187 28.123295100   0.037556500    192.168.1.13          52.32.165.214         TCP      66     64789 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2187: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.32.165.214
+Transmission Control Protocol, Src Port: 64789, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2188 28.140230400   0.016935300    143.204.55.3          192.168.1.13          TCP      70     443 → 64786 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2188: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 143.204.55.3, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64786, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2196 28.162862600   0.022632200    52.32.165.214         192.168.1.13          TCP      66     443 → 64781 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2196: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.32.165.214, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64781, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2199 28.164459800   0.001597200    3.165.190.102         192.168.1.13          TCP      70     443 → 64787 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2199: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 3.165.190.102, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64787, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2204 28.172176200   0.007716400    192.168.1.13          52.32.165.214         TCP      66     64790 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2204: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.32.165.214
+Transmission Control Protocol, Src Port: 64790, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2205 28.173139400   0.000963200    192.168.1.13          52.32.165.214         TCP      66     64791 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2205: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.32.165.214
+Transmission Control Protocol, Src Port: 64791, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2208 28.195334700   0.022195300    192.168.1.13          52.13.54.113          TCP      66     64792 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2208: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.13.54.113
+Transmission Control Protocol, Src Port: 64792, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2209 28.195674000   0.000339300    192.168.1.13          172.217.114.4         TCP      66     64793 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2209: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 172.217.114.4
+Transmission Control Protocol, Src Port: 64793, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2217 28.219335600   0.023661600    3.165.190.107         192.168.1.13          TCP      70     443 → 64788 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2217: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 3.165.190.107, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64788, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2218 28.226191100   0.006855500    54.158.164.13         192.168.1.13          TCP      66     443 → 64783 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 2218: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 54.158.164.13, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64783, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2221 28.234551800   0.008360700    52.13.54.113          192.168.1.13          TCP      66     443 → 64784 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2221: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64784, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2222 28.250122900   0.015571100    172.217.114.4         192.168.1.13          TCP      70     443 → 64793 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1412 SACK_PERM WS=256
+
+Frame 2222: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 172.217.114.4, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64793, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2224 28.250878200   0.000755300    192.168.1.13          52.13.54.113          TCP      66     64794 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2224: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.13.54.113
+Transmission Control Protocol, Src Port: 64794, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2225 28.251523600   0.000645400    192.168.1.13          52.13.54.113          TCP      66     64795 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2225: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.13.54.113
+Transmission Control Protocol, Src Port: 64795, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2241 28.322315800   0.070792200    192.168.1.13          52.32.165.214         TCP      66     64796 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2241: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.32.165.214
+Transmission Control Protocol, Src Port: 64796, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2259 28.387860300   0.065544500    192.168.1.13          52.13.54.113          TCP      66     64797 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2259: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.13.54.113
+Transmission Control Protocol, Src Port: 64797, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2260 28.412596500   0.024736200    52.32.165.214         192.168.1.13          TCP      66     443 → 64789 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2260: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.32.165.214, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64789, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2274 28.464800700   0.052204200    52.32.165.214         192.168.1.13          TCP      66     443 → 64791 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2274: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.32.165.214, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64791, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2288 28.480454300   0.015653600    52.32.165.214         192.168.1.13          TCP      66     443 → 64790 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2288: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.32.165.214, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64790, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2289 28.486680700   0.006226400    52.13.54.113          192.168.1.13          TCP      66     443 → 64792 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2289: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64792, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2295 28.523908000   0.037227300    192.168.1.13          104.18.5.137          TCP      66     64798 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2295: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 104.18.5.137
+Transmission Control Protocol, Src Port: 64798, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2298 28.550982500   0.027074500    52.13.54.113          192.168.1.13          TCP      66     443 → 64794 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2298: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64794, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2299 28.552190800   0.001208300    52.13.54.113          192.168.1.13          TCP      66     443 → 64795 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2299: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64795, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2326 28.591651800   0.039461000    192.168.1.13          104.18.4.137          TCP      66     64799 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2326: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 104.18.4.137
+Transmission Control Protocol, Src Port: 64799, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2341 28.621599500   0.029947700    104.18.4.137          192.168.1.13          TCP      66     443 → 64799 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=8192
+
+Frame 2341: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.18.4.137, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64799, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2344 28.625273200   0.003673700    52.32.165.214         192.168.1.13          TCP      66     443 → 64796 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2344: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.32.165.214, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64796, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2347 28.636915200   0.011642000    104.18.5.137          192.168.1.13          TCP      66     443 → 64798 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=8192
+
+Frame 2347: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.18.5.137, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64798, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2354 28.683281500   0.046366300    52.13.54.113          192.168.1.13          TCP      66     443 → 64797 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2354: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64797, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2591 29.181694600   0.498413100    143.204.55.3          192.168.1.13          TCP      70     [TCP Retransmission] 443 → 64786 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2591: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 143.204.55.3, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64786, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2601 29.236524500   0.054829900    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64784 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2601: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64784, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2606 29.266140700   0.029616200    3.165.190.107         192.168.1.13          TCP      70     [TCP Retransmission] 443 → 64788 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2606: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 3.165.190.107, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64788, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2607 29.593112300   0.326971600    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64792 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2607: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64792, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2608 29.593114000   0.000001700    52.32.165.214         192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64790 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2608: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.32.165.214, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64790, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2609 29.593116300   0.000002300    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64794 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2609: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64794, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2610 29.593117400   0.000001100    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64795 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2610: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64795, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2612 29.642045400   0.048928000    104.18.5.137          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64798 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1400 SACK_PERM WS=8192
+
+Frame 2612: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.18.5.137, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64798, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2615 29.691805100   0.049759700    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64797 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 2615: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64797, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2625 29.837263100   0.145458000    192.168.1.13          23.22.215.131         TCP      66     64800 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2625: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 23.22.215.131
+Transmission Control Protocol, Src Port: 64800, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2626 29.839129700   0.001866600    192.168.1.13          108.139.86.27         TCP      66     64801 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2626: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 108.139.86.27
+Transmission Control Protocol, Src Port: 64801, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2634 29.886085600   0.046955900    108.139.86.27         192.168.1.13          TCP      66     443 → 64801 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2634: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 108.139.86.27, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64801, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2642 29.908158400   0.022072800    192.168.1.13          50.16.39.16           TCP      66     64802 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2642: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 50.16.39.16
+Transmission Control Protocol, Src Port: 64802, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2649 29.922514700   0.014356300    192.168.1.13          34.192.191.43         TCP      66     64803 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2649: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 34.192.191.43
+Transmission Control Protocol, Src Port: 64803, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2705 29.984353400   0.061838700    192.168.1.13          34.225.5.197          TCP      66     64804 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2705: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 34.225.5.197
+Transmission Control Protocol, Src Port: 64804, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2722 30.095176000   0.110822600    192.168.1.13          23.22.215.131         TCP      66     64805 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2722: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 23.22.215.131
+Transmission Control Protocol, Src Port: 64805, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2728 30.129933400   0.034757400    23.22.215.131         192.168.1.13          TCP      66     443 → 64800 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=4096
+
+Frame 2728: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 23.22.215.131, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64800, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2731 30.158427200   0.028493800    192.168.1.13          50.16.39.16           TCP      66     64806 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2731: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 50.16.39.16
+Transmission Control Protocol, Src Port: 64806, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2732 30.174482200   0.016055000    192.168.1.13          34.192.191.43         TCP      66     64807 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2732: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 34.192.191.43
+Transmission Control Protocol, Src Port: 64807, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2738 30.213025300   0.038543100    192.168.1.13          108.139.86.95         TCP      66     64808 → 80 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2738: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 108.139.86.95
+Transmission Control Protocol, Src Port: 64808, Dst Port: 80, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2739 30.213351400   0.000326100    192.168.1.13          108.139.86.95         TCP      66     64809 → 80 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2739: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 108.139.86.95
+Transmission Control Protocol, Src Port: 64809, Dst Port: 80, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2740 30.215864800   0.002513400    50.16.39.16           192.168.1.13          TCP      66     443 → 64802 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=4096
+
+Frame 2740: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 50.16.39.16, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64802, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2745 30.217801300   0.001936500    34.192.191.43         192.168.1.13          TCP      66     443 → 64803 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 2745: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 34.192.191.43, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64803, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2757 30.237358800   0.019557500    192.168.1.13          34.225.5.197          TCP      66     64810 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2757: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 34.225.5.197
+Transmission Control Protocol, Src Port: 64810, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2761 30.261715800   0.024357000    108.139.86.95         192.168.1.13          TCP      66     80 → 64808 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2761: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 108.139.86.95, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 80, Dst Port: 64808, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2762 30.261716500   0.000000700    108.139.86.95         192.168.1.13          TCP      66     80 → 64809 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 2762: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 108.139.86.95, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 80, Dst Port: 64809, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2776 30.280662500   0.018946000    34.225.5.197          192.168.1.13          TCP      66     443 → 64804 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 2776: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 34.225.5.197, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64804, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2821 30.335016300   0.054353800    192.168.1.13          54.158.164.13         TCP      66     64811 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2821: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 54.158.164.13
+Transmission Control Protocol, Src Port: 64811, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2829 30.368060100   0.033043800    192.168.1.13          172.217.115.4         TCP      66     64812 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2829: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 172.217.115.4
+Transmission Control Protocol, Src Port: 64812, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2835 30.399794400   0.031734300    23.22.215.131         192.168.1.13          TCP      66     443 → 64805 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=4096
+
+Frame 2835: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 23.22.215.131, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64805, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2849 30.422293300   0.022498900    172.217.115.4         192.168.1.13          TCP      70     443 → 64812 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1412 SACK_PERM WS=256
+
+Frame 2849: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 172.217.115.4, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64812, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2869 30.451672000   0.029378700    50.16.39.16           192.168.1.13          TCP      66     443 → 64806 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=4096
+
+Frame 2869: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 50.16.39.16, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64806, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2876 30.463862000   0.012190000    34.192.191.43         192.168.1.13          TCP      66     443 → 64807 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 2876: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 34.192.191.43, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64807, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2922 30.555661800   0.091799800    34.225.5.197          192.168.1.13          TCP      66     443 → 64810 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 2922: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 34.225.5.197, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64810, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2923 30.589929200   0.034267400    192.168.1.13          54.158.164.13         TCP      66     64813 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 2923: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 54.158.164.13
+Transmission Control Protocol, Src Port: 64813, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   2946 30.629847800   0.039918600    54.158.164.13         192.168.1.13          TCP      66     443 → 64811 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 2946: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 54.158.164.13, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64811, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3035 30.830424000   0.200576200    192.168.1.13          54.158.164.13         TCP      66     64814 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3035: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 54.158.164.13
+Transmission Control Protocol, Src Port: 64814, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3036 30.831364100   0.000940100    192.168.1.13          108.139.86.27         TCP      66     64815 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3036: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 108.139.86.27
+Transmission Control Protocol, Src Port: 64815, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3038 30.834255100   0.002891000    192.168.1.13          143.204.55.44         TCP      66     64816 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3038: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 143.204.55.44
+Transmission Control Protocol, Src Port: 64816, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3051 30.877468200   0.043213100    108.139.86.27         192.168.1.13          TCP      66     443 → 64815 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 3051: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 108.139.86.27, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64815, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3054 30.884170500   0.006702300    54.158.164.13         192.168.1.13          TCP      58     443 → 64813 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452
+
+Frame 3054: Packet, 58 bytes on wire (464 bits), 58 bytes captured (464 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 54.158.164.13, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64813, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3059 30.899196700   0.015026200    192.168.1.13          143.204.55.3          TCP      66     64817 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3059: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 143.204.55.3
+Transmission Control Protocol, Src Port: 64817, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3104 30.971461500   0.072264800    143.204.55.44         192.168.1.13          TCP      70     443 → 64816 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 3104: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 143.204.55.44, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64816, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3146 31.050255000   0.078793500    143.204.55.3          192.168.1.13          TCP      70     443 → 64817 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 3146: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 143.204.55.3, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64817, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3179 31.131026100   0.080771100    54.158.164.13         192.168.1.13          TCP      66     443 → 64814 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 3179: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 54.158.164.13, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64814, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3236 31.246565700   0.115539600    50.16.39.16           192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64802 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=4096
+
+Frame 3236: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 50.16.39.16, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64802, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3237 31.249561800   0.002996100    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64784 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3237: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64784, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3238 31.253309800   0.003748000    143.204.55.3          192.168.1.13          TCP      70     [TCP Retransmission] 443 → 64786 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 3238: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 143.204.55.3, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64786, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3250 31.327163900   0.073854100    192.168.1.13          54.158.164.13         TCP      66     64818 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3250: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 54.158.164.13
+Transmission Control Protocol, Src Port: 64818, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3259 31.329005500   0.001841600    34.225.5.197          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64804 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 3259: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 34.225.5.197, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64804, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3271 31.343875500   0.014870000    3.165.190.107         192.168.1.13          TCP      70     [TCP Retransmission] 443 → 64788 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 3271: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 3.165.190.107, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64788, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3311 31.482861300   0.138985800    50.16.39.16           192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64806 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=4096
+
+Frame 3311: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 50.16.39.16, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64806, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3316 31.500089500   0.017228200    52.32.165.214         192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64790 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3316: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.32.165.214, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64790, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3339 31.538038700   0.037949200    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64792 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3339: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64792, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3347 31.549966100   0.011927400    34.225.5.197          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64810 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 3347: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 34.225.5.197, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64810, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3355 31.579262500   0.029296400    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64794 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3355: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64794, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3359 31.586582300   0.007319800    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64795 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3359: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64795, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3366 31.630348000   0.043765700    54.158.164.13         192.168.1.13          TCP      66     443 → 64818 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 3366: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 54.158.164.13, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64818, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3369 31.634188200   0.003840200    192.168.1.13          52.5.252.158          TCP      66     64819 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3369: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.5.252.158
+Transmission Control Protocol, Src Port: 64819, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3372 31.697118000   0.062929800    192.168.1.13          3.223.131.144         TCP      66     64820 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3372: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 3.223.131.144
+Transmission Control Protocol, Src Port: 64820, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3373 31.705491200   0.008373200    52.13.54.113          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64797 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3373: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.13.54.113, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64797, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3392 31.888906900   0.183415700    192.168.1.13          52.5.252.158          TCP      66     64821 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3392: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 52.5.252.158
+Transmission Control Protocol, Src Port: 64821, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3394 31.934245400   0.045338500    52.5.252.158          192.168.1.13          TCP      66     443 → 64819 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3394: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.5.252.158, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64819, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3401 31.963832200   0.029586800    192.168.1.13          3.223.131.144         TCP      66     64822 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3401: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 3.223.131.144
+Transmission Control Protocol, Src Port: 64822, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3403 32.008378400   0.044546200    3.223.131.144         192.168.1.13          TCP      66     443 → 64820 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3403: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 3.223.131.144, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64820, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3407 32.086801500   0.078423100    143.204.55.3          192.168.1.13          TCP      70     [TCP Retransmission] 443 → 64817 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 3407: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 143.204.55.3, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64817, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3457 32.176792200   0.089990700    52.5.252.158          192.168.1.13          TCP      66     443 → 64821 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3457: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 52.5.252.158, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64821, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3498 32.251959500   0.075167300    3.223.131.144         192.168.1.13          TCP      66     443 → 64822 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3498: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 3.223.131.144, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64822, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3530 32.983905400   0.731945900    192.168.1.13          104.46.162.224        TCP      66     64823 → 443 [SYN] Seq=0 Win=65535 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 3530: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c), Dst: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f)
+Internet Protocol Version 4, Src: 192.168.1.13, Dst: 104.46.162.224
+Transmission Control Protocol, Src Port: 64823, Dst Port: 443, Seq: 0, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3531 33.039381400   0.055476000    3.223.131.144         192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64820 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3531: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 3.223.131.144, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64820, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3536 33.201277100   0.161895700    104.46.162.224        192.168.1.13          TCP      66     443 → 64823 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 WS=256 SACK_PERM
+
+Frame 3536: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 104.46.162.224, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64823, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3540 33.266079500   0.064802400    50.16.39.16           192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64802 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=4096
+
+Frame 3540: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 50.16.39.16, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64802, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3541 33.279257400   0.013177900    3.223.131.144         192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64822 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3541: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 3.223.131.144, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64822, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3544 33.377235100   0.097977700    34.225.5.197          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64804 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 3544: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 34.225.5.197, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64804, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3552 33.498402400   0.121167300    50.16.39.16           192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64806 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=4096
+
+Frame 3552: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 50.16.39.16, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64806, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3553 33.596781300   0.098378900    34.225.5.197          192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64810 [SYN, ACK] Seq=0 Ack=1 Win=62727 Len=0 MSS=1452 SACK_PERM WS=128
+
+Frame 3553: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 34.225.5.197, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64810, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3565 34.211244300   0.614463000    143.204.55.3          192.168.1.13          TCP      70     [TCP Retransmission] 443 → 64817 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
+
+Frame 3565: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 0
+Internet Protocol Version 4, Src: 143.204.55.3, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64817, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3570 35.121139300   0.909895000    3.223.131.144         192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64820 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3570: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 3.223.131.144, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64820, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Delta          Source                Destination           Protocol Length Info
+   3571 35.325147100   0.204007800    3.223.131.144         192.168.1.13          TCP      66     [TCP Retransmission] 443 → 64822 [SYN, ACK] Seq=0 Ack=1 Win=26883 Len=0 MSS=1452 SACK_PERM WS=256
+
+Frame 3571: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{2C690A94-30EC-4F9D-8E5D-D0F5F21D1D05}, id 0
+Ethernet II, Src: GuangzhouVSo_26:16:1f (b4:64:15:26:16:1f), Dst: 72:33:15:a6:d4:8c (72:33:15:a6:d4:8c)
+Internet Protocol Version 4, Src: 3.223.131.144, Dst: 192.168.1.13
+Transmission Control Protocol, Src Port: 443, Dst Port: 64822, Seq: 0, Ack: 1, Len: 0
