@@ -1,0 +1,19 @@
+### DNS query and answer
+My PC ( 192.168.1.13) asked the DNS server ( 192.168.1.1  ) for the address of google.com.
+The server answered with   Standard query 0x0002 A google.com
+
+### DNS query and answer
+My PC (192.168.1.1) asked the DNS server (192.168.1.13) for the address of google.com.
+The server answered with   Standard query response 0x0002 A google.com A 142.250.200.174
+
+### DNS query and answer
+My PC (192.168.1.13) asked the DNS server (192.168.1.1) for the address of google.com.
+The server answered with  Standard query response 0x0002 A google.com A 142.250.200.174
+
+ICMP REQWEST
+My PC (192.168.1.13) sent an ICMP echo request (type 74) to 142.250.200.174 .
+The server sent back an echo reply (type 78), which shows it is reachable.
+
+ICMP REPLY
+
+142.250.200.174 TO 192.168.1.13 ICMP PING REPLY
