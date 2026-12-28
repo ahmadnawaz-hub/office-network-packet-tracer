@@ -1,12 +1,8 @@
+   Time           Delta          Source                Destination           Protocol Length Info
+     21.060005400   0.461963700    192.168.1.13          108.139.60.28         TCP      66     64765 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
 
+ Time           Delta          Source                Destination           Protocol Length Info
+  21.109543600   0.049538200    108.139.60.28         192.168.1.13          TCP      66     443 → 64765 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
 
-No.     Time           Delta          Source                Destination           Protocol Length Info
-    423 21.060005400   0.461963700    192.168.1.13          108.139.60.28         TCP      66     64765 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
-
-
-No.     Time           Delta          Source                Destination           Protocol Length Info
-    425 21.109543600   0.049538200    108.139.60.28         192.168.1.13          TCP      66     443 → 64765 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=1440 SACK_PERM WS=512
-
-
-No.     Time           Delta          Source                Destination           Protocol Length Info
-    453 21.255296700   0.145753100    192.168.1.13          35.190.80.1           TCP      66     [TCP Retransmission] 64761 → 443 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 WS=256 SACK_PERM
+time            Delata          Source          Destination    portocol   Length    Info
+ 21.160811000	0.049802100	    192.168.1.13   108.139.60.28 	 TCP	    66	    64765 → 443 [ACK] Seq=1 Ack=1 Win=67072 Len=0 SLE=1441 SRE=2020
